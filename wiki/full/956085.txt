@@ -1,0 +1,71 @@
+A telephone jack and a telephone plug are electrical connectors for connecting a telephone set or other telecommunications apparatus to the telephone wiring inside a building, establishing a connection to a telephone network. The plug is inserted into its counterpart, the jack, which is commonly affixed to a wall or baseboard. The standards for telephone jacks and plugs vary from country to country, though the 6P2C style modular plug has become by far the most common type.
+A connection standard, such as RJ11, specifies not only the physical aspects of an electrical connector, but also the signal definitions for each contact, and the pinout of the device, i.e. the assignment or function of each contact. Modular connectors are specified for the registered jack (RJ) series of connectors, as well as for Ethernet and other connectors, such as 4P4C (4 position, 4 contacts) modular connectors, the de facto standard on handset cords, often improperly referred to as RJ connectors.
+
+
+== History ==
+Historically, telephones were typically owned by the telephone company, and were usually permanently wired to the telephone line. For some applications it was necessary or convenient to provide portable telephone sets that could be moved to a different location within the customer's premises. For this purpose telephone companies developed jacks and plugs in various designs with various numbers of contacts. Before c. 1930, concentric connectors with three contacts were usually sufficient, but the upgrade of telephone sets to anti-sidetone circuitry in the 1930s required at least four conductors between a desk set and the subscriber set that contained the telephone hybrid and a ringer. For this purpose, Bell System engineers developed a cube-shaped four-prong plug (type no. 283) with uneven prong spacings to avoid improper insertion into the jack.
+The cubic design was changed to a round version (No. 505A) in the mid 1960s. The four-prong jack and plug combination was the standard line connection for all portable telephone sets until the conversion to modular jacks in the 1970s, typified by the Registered Jack standards promulgated in U.S. federal law.
+Many countries initially used different specifications for connectors, and some national connector types remain in service, but few are used for new installations for which modular connector types are prescribed.
+
+
+== Connections ==
+The installation of a conventional wired telephone set has four connection points, each of which may be hardwired, but more often use a plug and socket:
+
+telephone line to phone cord: The wall jack. This connection is the most standardized, and often regulated as the boundary between an individual's telephone and the telephone network. In many residences, though, the boundary between utility-owned and household-owned cabling is a network interface on an outside wall known as the demarcation point; all wall jacks in the home are part of the household's internal wiring.
+telephone cord to telephone set base: This connection is generally not regulated, but instead follows de facto standards. It is often a 6P4C connector, which is often RJ11, but may be proprietary or hardwired.
+telephone set base to handset cord: By de facto standard, this is usually a 4P4C connector.
+handset cord to handset: The handset end of the straight-through handset cord also uses a 4P4C connector.
+Some of these may be absent: Wired telephones may not have a separate base and handset. The defining characteristic of wireless telephones is that they do not have a handset cord, and the defining characteristic of mobile telephones is that they do not have a phone cord.
+
+
+== Wiring ==
+
+A standard specifies both a physical connector and how it is wired. Sometimes the same connector is used by different countries but wired in different ways.
+For example, telephone cables in the UK typically have a BS 6312 (UK standard) plug at the wall end and a 6P4C or 6P2C modular connector at the telephone end: this latter may be wired as per the RJ11 standard (with pins 3 and 4), or it may be wired with pins 2 and 5, as a straight-through cable from the BT plug (which uses pins 2 and 5 for the line, unlike RJ11, which uses pins 3 and 4). Thus cables are not in general compatible between different phones, as the phone base may have a socket with pins 2 and 5 (requiring a straight-through cable), or have an RJ11 socket (requiring a crossover cable).
+When modular connectors are used, the latch release of the connector should be on the ridge side of flat phone wire in order to maintain polarity.
+Though four wires are typically used in U.S. phone cabling, only two are necessary for telecommunication. In the event that a second line is needed, the other two are used.  They are also sometimes used to provide power for telephone dial lamps (6 volts AC, as in the Princess phone), or other features.
+
+
+== List of plugs ==
+
+
+=== Modular connectors ===
+
+4P4C and 4P2C for handset cables (often erroneously referred to as RJ9, RJ10, and RJ22)
+6P2C for RJ11 single telephone line
+6P4C for RJ14 two telephone lines
+6P6C for RJ25 three telephone lines
+8P8C for RJ61X four telephone lines, RJ48S and RJ48C for four-wire data lines, RJ31X single telephone line with equipment disconnect, RJ38X (similar to RJ31X but with continuity circuit)
+
+
+=== Other connectors ===
+50-pin miniature ribbon connector for RJ21X, used for up to 25 lines for multiline phones such as the ITT 2564, key telephone systems such as the 1A2 Key System, and PBX systems.
+
+
+=== International standards ===
+RJ11, by far the most common
+BS 6312, British
+F-010, French
+TAE connector, German
+
+
+=== National standards ===
+TDO-connector, Austria
+WT-4, Polish and Eastern Bloc national standard, also adopted in Russia as ШТР-IV (SHTR-IV)
+
+The Polish WT-4 plug is also adopted in the Eastern Bloc and Russia as ШТР-IV (SHTR-IV) and has four metal pins and an additional fourth dielectric pin. The corresponding socket comes in two variants. The GTN-4 socket (РТШ-IV (RTSH-IV) in Russia) provides a 4 pin connection (in most cases, the two rightmost pins are used for connecting a single line). The GTNC-4 (РТШК-IV, RTSHK-IV) is a GTN-4 socket that has an additional circuit. The 5th plastic pin of the inserted plug disconnects a 1μF capacitor that otherwise closes the circuit of the telephone line when the plug is not inserted. This feature allows testing the line when the phone is not plugged in. The usage of a capacitor is mostly obsolete and GTN-4 sockets produced later reuse the capacitor compartment for an additional RJ11 socket.
+
+
+=== Legacy ===
+
+600 series connector, Australia
+Protea, South Africa
+SS 455 15 50, Sweden and Iceland
+Telebrás plug, Brazil
+Tripolar plug, Italy
+BTicino 2021 (with or without line interruption), Italy (rare)
+
+
+== List by country or territory ==
+
+This list covers only single-line telephone plugs commonly used in homes and other small installations; there are 44 different variations of plugs, including an Israeli version of BS6312 with different internal wiring of the pins, plus hard wiring to a junction box with no adapter. Special telephone sets use a variety of special plugs, for example micro ribbon for key telephone systems.

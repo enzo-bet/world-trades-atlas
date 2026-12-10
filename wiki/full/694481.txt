@@ -1,0 +1,23 @@
+A ballcock (also balltap or float valve) is a mechanism or machine for filling water tanks, such as those found in flush toilets, while avoiding overflow and (in the event of low water pressure) backflow. The modern ballcock was invented by José Antonio de Alzate y Ramírez, a Mexican priest and scientist, who described the device in 1790 in the Gaceta de Literatura Méxicana. The ballcock device was patented in 1797 for use in steam engines by Edmund Cartwright.
+In its most basic form the ballcock consists of a valve connected to a hollow, sealed float by means of a lever mounted near the top of the tank.  The float is often ball-shaped, hence the name ballcock. The valve is connected to the incoming water supply, and is opened and closed by the lever which has the float mounted on the end.  When the water level rises, the float rises with it; once it rises to a pre-set level, the lever mechanism forces the valve closed and shuts off the water flow.  This is an example of negative feedback and of proportional control.
+An alternative to the traditional ballcock is the float cup, pioneered in 1957 by the Fluidmaster founder Adolf Schoepe, which is integrated with the tank's fill valve and so consumes less space. A later innovation, the floatless fill valve, designed for low-profile, low-flow toilet tanks, uses a pressure-sensing diaphragm mechanism instead of a float to control the inlet valve. Delay valves, which delay the filling until the level has dropped to a low level, avert short-cycling of the water supply.
+
+
+== Common types of ballcock ==
+
+
+=== Piston valves ===
+The oldest form of ballcock uses a lever connected to a float to move a piston within the valve, pressing a washer against the water inlet to close the valve at the required water level. When the water level falls, the float falls with it, and the lever arm slides the piston away from the water inlet, allowing water to pass through the valve until the float rises to the required water level again. 
+These valves require either a large float or, more usually, a long float arm to provide sufficient force against the valve's washer to close the water inlet against water under pressure. 
+
+
+=== Diaphragm valves ===
+
+Diaphragm valve ballcocks contain a flexible diaphragm inside the body of the ballcock, which is pressed against the water inlet by a moving plunger or pin. The plunger is held against the diaphragm by the lever arm connected to the float, but when the water level falls the lever arm rotates away from the plunger, allowing water pressure at the inlet to move the diaphragm and open the valve. As the float rises, the float arm presses against the plunger, which forces the diaphragm to move back against the inlet, sealing the valve.
+These ballcocks also require a long float arm to provide sufficient force to hold the diaphragm tightly against the water inlet. 
+Some ballcocks of this type have an adjustable screw between the float arm and the pin, to allow the water level to be adjusted by changing the angle of the float arm in the valve's closed state.
+
+
+=== Equilibrium valves ===
+Equilibrium float valves do not rely on mechanical force from the float to close the water inlet, but instead use water pressure to create imbalanced forces which hold a diaphragm against the outlet or inlet, with the float used to control the pressure applied to one side of the diaphragm. 
+These valves typically use the float to open and close a small aperture in a secondary chamber of the valve, which requires very little force to seal. This permits equilibrium float valves to have much smaller floats with short float arms, making them much more compact. They are very common in WC cisterns, where space is restricted.

@@ -1,0 +1,43 @@
+In sewing, a seam is the join where two or more layers of fabric, leather, or other materials are held together with stitches. Prior to the invention of the sewing machine, all sewing was done by hand. Seams in modern mass-produced household textiles, sporting goods, and ready-to-wear clothing are sewn by computerized machines, while home shoemaking, dressmaking, quilting, crafts, haute couture and tailoring may use a combination of hand and machine sewing.
+In clothing construction, seams are classified by their type (plain, lapped, abutted, or French seams) and position in the finished garment (center back seam, inseam, side seam). Seams are finished with a variety of techniques to prevent raveling of raw fabric edges and to neaten the inside of garments.
+The most common standard for seams is ASTM International ASTM D6193-16(2020)  This standard  also covers various types of stitches
+
+
+== Types ==
+
+All basics seams used in clothing construction are variants on four basic types of seams:
+
+Plain seams
+French seams
+Flat or abutted seams
+Flat Felled or Faux Flat Felled
+
+A plain seam is the most common type of machine-sewn seam. It joins two pieces of fabric together face-to-face by sewing through both pieces, leaving a seam allowance with raw edges inside the work. The seam allowance usually requires some sort of seam finish, usually an overlock in ready to wear or bias tape in couture sewing, to prevent raveling.
+Either piping or cording may be inserted into a plain seam.
+In a French seam, the raw edges of the fabric are fully enclosed for a neat finish. The seam is first sewn with wrong sides together at 1⁄4-inch (0.6 cm) seam allowance, then the seam allowances are trimmed to 1⁄8 inch (0.3 cm) and pressed. The project is then flipped over, and a second seam is sewn with 1⁄4-inch seam allowance with right sides together, enclosing the raw edges of the original seam.
+In a flat or abutted seam, two pieces of fabric are joined edge-to edge with no overlap and sewn with hand or machine stitching that encloses the raw edges. Antique or old German seam is the 19th century name for a hand-sewn flat seam that joins two pieces of fabric at their selvages. This type of construction is found in traditional linen garments such as shirts and chemises, and in hand-made sheets pieced from narrow loom widths of linen.
+In a faux flat felled seam, two pieces of fabric are sewn with wrong sides together, usually at 1⁄2 inch (1.3 cm). One side of the seam allowance is trimmed to 1⁄8 inch (0.3 cm), followed by folding the 1⁄2-inch side in half and pressing down, then edge stitching. These seams have historically been used in shirts for men. A true flat felled seam is produced on a double needle flat felled machine, and they are most often used for the inseam, yoke, and crotch seam of jeans.  
+
+
+== Finishes ==
+A seam finish is a treatment that secures and neatens the raw edges of a plain seam to prevent raveling, by sewing over the raw edges or enclosing them in some sort of binding.
+On mass-produced clothing, the seam allowances of plain seams are usually finished with an overlock stitch using a serger, which trims the seam allowance as it stitches. Plain seams may also be pressed open, with each seam allowance separately secured with an overlock stitch.  Traditional home sewing techniques for finishing plain seams include trimming with pinking shears, oversewing with a zig-zag stitch, and hand or machine overcasting.
+A bound seam has each of the raw edges of its seam allowances enclosed in a strip of fabric, lace or net 'binding' that has been folded in half lengthwise. An example of binding is double-fold bias tape. The binding's fold is wrapped around the raw edge of the seam allowance and is stitched, through all layers, catching underside of the binding in stitching. Bound seams are often used on lightweight fabrics including silk and chiffon and on unlined garments to produce a neat finish.
+A Hong Kong seam or Hong Kong finish is a home sewing term for a type of bound seam in which each raw edge of the seam allowance is separately encased in a fabric binding. In couture sewing or tailoring, the binding is usually a bias-cut strip of lightweight lining fabric; in home sewing, commercial bias tape is often used.
+In a Hong Kong finish, a bias strip of fabric is cut to the width of the seam allowance plus 1⁄4 inch (0.6 cm). The bias strip is placed on top of the seam allowance, right sides together, and stitched 1⁄8 inch (0.3 cm) from raw edges.  The bias strip is then folded over the raw edge and around to the underside and stitched in place.
+
+
+== Position ==
+In clothing construction, seams are identified by their position in the finished garment.
+A center front seam runs vertically down the front of a garment.
+A center back seam or back seam runs vertically down the center-back of a garment. It can be used to create anatomical shaping to the back portion of a garment particularly through the waist area and hips. It can also be used for styling and functional purposes involving pleats, vents, flare toward the hem or for back closures such as buttoned plackets or zippers.
+A side seam runs vertically down the side of a garment.
+A side-back seam runs from the armscye to the waist, and fits the garment to the curve below the shoulder blades.  Side-back seams may be used instead of, or in combination with, side and center back seams.
+A shoulder seam runs from the neckline to the armscye, usually at the highest point of the shoulder. A shoulder seam which extends beyond the shoulder point is called a drop shoulder.
+Princess seams in the front or back run from the shoulder or armscye to the hem at the side-back or side-front.  Princess seams shape the garment to the body's curves and eliminate the need for darting at the bust, waist, and shoulder.
+An inseam is the seam from the bottom crotch to the lower ankle that binds the length of the inner trouser leg. The inseam length determines the length of the inner pant leg. In the UK this is usually known as the inside-leg measurement (for trousers fit).
+
+
+== Notching or clipping a curved seam ==
+When making an outward-curved seam, the material will have reduced bulk and lie flat if notches are cut into the seam allowance. Alternatively, when making an inward-curved seam, clips are cut into the seam allowance to help the seam lie flat with reduced bulk in the fabric.
+Once seam allowances are pinned or basted, they are often pressed flat with an iron before sewing the final seam. Pressing the seam allowances makes it easier to sew a consistent finished seam.

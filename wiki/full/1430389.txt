@@ -1,0 +1,63 @@
+Twinaxial cabling, or twinax, is a type of cable similar to coaxial cable, but with two inner conductors in a twisted pair instead of one. Due to cost efficiency it is becoming common in modern (2013) very-short-range high-speed differential signaling applications.
+
+
+== Legacy applications ==
+
+
+=== IBM ===
+Historically, twinax was the cable specified for the IBM 5250 terminals and printers, used with IBM's System/34, System/36, System/38, and IBM AS/400 midrange hosts, and with IBM Power Systems machines running IBM i. The data transmission is half-duplex, balanced transmission, at 1 Mbit/s, on a single shielded, 110 Ω twisted pair.
+With twinax, seven devices can be addressed, from workstation address 0 to 6. The devices do not have to be sequential.
+Twinax is a bus topology that requires termination to function properly. Most twinax T-connectors have an automatic termination feature. For use in buildings wired with Category 3 or higher twisted pair there are baluns that convert Twinax to twisted pair and hubs that convert from a bus topology to a star topology.
+Twinax was designed by IBM. Its main advantages were high speed (1 Mbit/s versus 9600 bit/s) and multiple addressable devices per connection. The main disadvantage was the requirement for proprietary twinax cabling with bulky screw-shell connectors.
+
+
+==== Physical layer ====
+Signals are sent differentially over the wires at 1 Mbit/s (1 μs/bit ± 2%), Manchester coded, with preemphasis. The signal coding is only approximately differential and not completely differentially balanced. In general, one of the two signal lines is driven to −0.32 V ± 20%, while the other carries 0 V. This, itself, could be considered as two differential signals of ±0.16 V superimposed on a −0.16 V common mode level. However, to provide preemphasis, for the first 250 ns (1/4 bit time) after a signal is driven low, the negative signal line is driven to −1.6 V. During this time, the common-mode voltage is −0.8 V.
+This signal is designed to provide a minimum of ±100 mV at the end of 152 m (500 feet) of cable.
+The two wires are denoted A and B. To encode a 0 bit, A>B for the first half of the bit time, and A<B for the second half. A 1 bit is the opposite. Thus, each signal line is driven low for either 500 or 1000 ns at a time, of which the first 250 ns is emphasized.
+The plug consists of two pins of the same gender.
+
+
+==== Data link layer ====
+A message begins with five normal 1 bits (A driven low for 500 ns, then B driven low for 500 ns) for bit synchronization, followed by a special frame sync pattern, three bit times long, that violates the usual Manchester encoding rules. A is driven low for 1500 ns, then B is driven low for 1500 ns. This is like a 1 bit sent at 1/3 normal speed (although the preemphasis pulses remain 250 ns long).
+This pattern is followed by up to 256 16-bit data frames. Each data frame consists of a start bit of 1, an 8-bit data field, a 3-bit station address, and an even parity bit (which includes the start bit, so is equivalent to odd parity over the data and address fields only). This is then followed by three or more fill bits of 0. The bits within each frame are sent lsbit-first.
+All messages are sent between the controller (master) and one slave device. The first frame in a message from the controller contains the device's address, from 0 to 6. The address field of following frames can be any value from 0 to 6, although is usually set to the device's address as well. The final frame in a message includes an address of 7 (all ones) as an end-of-message (EOM) indicator. A single-frame message does not have an EOM indicator.
+When a command calls for a response, the device is expected to respond in 30 to 80 μs. A device's response also consists of up to 256 frames, and includes its address in all frames but the last. In this case, a single-frame response includes the EOM address, and the controller assumes it comes from the device it most recently addressed.
+Generally, the first frame in a message is a command byte, and following frames are associated data.
+
+
+=== MIL-STD-1553 ===
+MIL-STD-1553 specifies that the data bus should have characteristic impedance between 70 and 85 ohms, while the industry has standardized on 78 ohms. Likewise the industry has generally standardized on the cable known as twinax cable that has a characteristic impedance of 78 ohms.
+
+
+== Current applications ==
+
+
+=== Networking (Direct-Attach Copper) ===
+
+Direct-Attach Copper (DAC) is a type of standard cabling used in Small Form-factor Pluggable (SFP) Ethernet, initially defined with SFP+ Direct-Attach Copper (10GSFP+Cu), which provides 10 Gigabit Ethernet over either an active or passive twinax cable assembly and connects directly into an SFP+ housing. An active twinax cable has active electronic components in the SFP+ housing to improve the signal quality; a passive twinax cable is mainly just a straight "wire" and contains few components. Generally, twinax cables shorter than 7 meters are passive and those longer than 7 meters are active, but this may vary from vendor to vendor. SFP+ Direct Attach Copper (DAC) is a popular choice for 10G Ethernet reaches up to 10 m due to low latency and low cost.
+One major application is connecting network hardware through their SFP+ interfaces. This type of connection is able to transmit at 10 gigabits/second full duplex speed over 5 meter distances. Moreover, this setup offers 15 to 25 times lower transceiver latency than current 10GBASE-T Cat 6/Cat 6A/Cat 7 cabling systems: 0.1 μs for Twinax with SFP+ versus 1.5 to 2.5 μs for current 10GBASE-T specification. The power draw of Twinax with SFP+ is around 0.1 watts, which is also much better than 4–8 watts for 10GBASE-T.
+As always with cabling, one of the consideration points is the bit error ratio (BER). Twinax copper cabling has a BER of better than 10−18 according to Cisco, and therefore is acceptable for applications in critical environments.
+
+Cables must not be bent below their minimum bend radius, which depends upon cable size as expressed in AWG. The table on the right summarizes minimum values typically admitted for SFP+ sustained bend radiuses.
+This SFP+ twinax DAC is also referred to as "10GBASE-CR" or "10GBASE-CR1" by some manufacturers, even though there is no IEEE or other standard with that name.
+
+
+==== Higher rates ====
+A 40 Gbps QSFP+ (Quad SFP+) was defined in 2012. 802.3ba-2010 defines 40 Gigabit Ethernet over this connection as "40GBASE-CR4" and a 100 Gigabit connection over three of these connections named 100GBASE-CR10 (now in phase out).
+SFP28, which runs at 28 Gbps for 25 Gigabit Ethernet (25GBASE-CR1), was defined in 2014; a quad version (QSFP28) capable of running 100 Gbps was also defined. The newer QSFP28 connection runs 100GBASE-CR4 Ethernet (802.3bj-2010).
+SFP112 was defined in 2018, with 100 Gbps per pair. All these versions retain the same length limit.
+
+
+=== SATA 3.0 cables ===
+
+SATA 3.0 cables are implemented using twinax.
+
+
+=== DisplayPort ===
+Many manufacturers of DisplayPort cabling are also using twinax configurations to accommodate the strict insertion loss, return loss, and crosstalk requirements for the 2.7 Gbit/s signaling rate.
+
+
+=== MIL-STD-1553 ===
+The cable used to connect the MIL-STD-1553 bus and stub devices has a characteristic impedance of 78 ohms at 1 MHz. A 2-conductor twisted-pair cable known as twinax is used to connect the bus and stub devices. The insulated pairs are balanced and have an overall shielding braid around the pairs. The twisting of the signal-carrying pairs theoretically cancels any random induced noise caused by the pair. The two internal dielectric fillers separate the braid from the pairs to minimize the leakage capacitance to ground. The fillers also assist in uniform twisting of the pairs. The 90% braid coverage protects the pair from external noise. The PVC outer jacket cable is suitable for laboratory use, while the high-temperature rated outer jacket cable is applicable for vehicle use.
+A concentric bayonet plug known as "TRB" is used.

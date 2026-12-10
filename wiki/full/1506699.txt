@@ -1,0 +1,393 @@
+Emergency vehicle lighting, also known as simply emergency lighting or emergency lights, is a type of vehicle lighting used to visually announce a vehicle's presence to other road users. A sub-type of emergency vehicle equipment, emergency vehicle lighting is generally used by emergency vehicles and other authorized vehicles in a variety of colors.
+Emergency vehicle lighting refers to any of several visual warning devices, which may be known as lightbars or beacons, fitted to a vehicle and used when the driver wishes to convey to other road users the urgency of their journey, to provide additional warning of a hazard when stationary, or in the case of law enforcement as a means of signalling another motorist that a traffic stop is being initiated. These lights may be dedicated emergency lights, such as a beacon or a lightbar, or modified stock lighting, such as a wig-wag or hideaway light, and are additional to any standard lighting on the car such as hazard lights. They are often used along with a siren system to increase their effectiveness and provide audible warnings alongside the visual warnings produced by the lights.
+In many jurisdictions, the use of emergency lights may afford the user specific legal powers, and may place requirements on other road users to behave differently, such as compelling them to pull to the side of the road and yield right-of-way in traffic so the vehicle may proceed through unimpeded. Laws regarding and restricting the use of these lights vary widely among jurisdictions, and in some areas non-emergency vehicles such as school buses, and semi-emergency vehicles such as tow trucks, may be permitted to use similar lights.
+
+
+== History ==
+
+Early emergency lights were often red lights mounted to the front or roof of a vehicle.
+The use of the blue emergency light originates in Germany during World War II. As a result of the "Verdunkelung", a black-out measure for aerial defense from 1935, cobalt blue was regulated to replace the red color used until 1938 in German emergency vehicle lights. Due to the scattering properties of the blue color, it is only visible to lower altitudes and is therefore less easily spotted by enemy airplanes.
+
+
+== Purpose ==
+Emergency vehicle lighting is generally used to clear the right of way for emergency vehicles, or to warn approaching motorists of potential hazards, such as a vehicle that is stopped or moving slower than the rate of traffic, or a car that has been pulled over. It may also be used to provide specific directions to motorists, such as a command to pull over. Some vehicles incorporate a small arrow board to direct traffic.
+The use of emergency beacons is restricted by law in many jurisdictions only for responding to an emergency, initiating a traffic stop, bona fide training exercises, or when a specific hazard exists in the road. Most private security agencies have special permits that allow them to use beacons in specific areas. It has yet to be determined whether autonomous vehicles will be required to carry lights, or what colors or patterns they might exhibit to warn off aggressive human drivers.
+
+
+== Optical types ==
+The optical and mechanical characteristics of the lights used can have a significant effect on the look of the vehicle and how readily it gains attention in emergencies.
+
+
+=== Steady burning ===
+The simplest form of lighting is a steadily burning lamp. These may be white lights used on scene to enable emergency workers to see what they are doing, or they may be colored lights that advertise the emergency vehicle's presence. In the latter case, steadily burning lights are often used alongside rotating or flashing lights rather than on their own, though historically some emergency vehicles only displayed steadily burning lights. For example, California Vehicle Code Section 25252 states: "Every authorized emergency vehicle shall be equipped with at least one steady burning red warning lamp visible from at least 1,000 feet to the front of the vehicle."
+
+
+=== Rotating light ===
+
+These revolving lights may contain a single, stationary bulb around which a curved mirror is spun (or which is attached to a spinning mirror), or a lamp with a Fresnel lens. This creates rotating beams of light, appearing to flash when viewed. Larger rotating lights may contain modular or sealed-beam lamps which rotate as an assembly (commonly two or four bulbs, but possibly one or three).
+To protect the workings of the beacon, a plastic dome often covers the assembly. These domes usually come in solid colors, but in some cases the front and back halves of the dome are different colors. Other beacons use a clear dome with colored lenses on each lamp; in the latter case, these rotating beacons are sometimes referred to colloquially as ‘gumball machines’ or sometimes ‘cherry tops’ in the case of red lights.
+Rotating lights often use a quartz-halogen or conventional incandescent bulb, though some rotating beacons are now made with LEDs rather than bulbs.
+Rotating lights may be used in lightbars as well as in single beacons. In a modern enclosed lightbar, generally ‘V’- or diamond-shaped mirrors are provided between the lamps to give the effect of multiple flashing lights.
+
+
+=== Strobe lights ===
+Some emergency lighting is based on strobe lights similar to those used in flash photography. These xenon flash lamps put out a very brief but very bright flash by discharging a large current through a gas which ionizes it. The light produced has a somewhat bluish emission spectrum, which makes red lightbars glow a fuchsia-pink color when lit.
+Strobe lighting did provide intense light which could improve visibility, but the short duration of the individual flash made it necessary to design the electronics to issue multiple consecutive flashes before alternating with the other associated lens pair. This purportedly allowed time for the human eye and mind to key in and observe the source of the light. Since the changeover to LED lighting units, which could easily allow for longer duration illumination time, they have instead chosen to mimic what is actually a shortcoming of the strobe light, and design the LED light head to illuminate with multiple short duration flashes. It has been noted that depending on the surrounding lighting conditions and other vehicle lighting, strobe only warning lighting did not allow for the same level of perception of distance from the source that traditional light bar and incandescent flashing lights would provide, especially on dark highways and similar locations.
+
+
+=== LED lighting ===
+
+Light-emitting diodes are small, completely solid state, very power-efficient, long-lasting (as they have no filaments to burn out) and can be seen very easily even at great distances and in sunlight. LED emergency lights entered standard use around the 2000s and 2010s, replacing most rotating and strobe lights.
+Whether as lightbars or single beacons, LED-based lights typically use a clear, colorless dome because the light color is an intrinsic property of the LEDs themselves. LED-based lightbars can be made very thin, reducing wind resistance by around 8-10 percent, or made very flat and used in novel applications, for example to flip up under a sun visor.
+LED lights are often used in a mode similar to conventional strobe lights, however they can be programmed with a wider variety of flash patterns because of their ability to be switched directly by electronics, as opposed to discharging a capacitor through a gas-filled tube.
+LED lights produce relatively little heat when in use. In colder inclement climates, this has resulted in LED emergency vehicle warning lights (as well as traffic lights) being obscured by the buildup of frost or snow, raising safety concerns. Solutions are being researched to provide a heat source, as necessary in certain weather conditions, to keep LED lights clear of snow and frost.
+
+
+=== Modification of stock lighting ===
+The vehicle's stock lighting may also be modified to add flashing and strobe effects. This can be done by adding electronics to the existing lighting system (for instance, to create a wig-wag), or by drilling holes in the reflectors of stock lighting and inserting flashing lights in those holes.
+
+
+=== Information matrix signs ===
+
+Some emergency vehicles use signs made up of a large number of light sources (usually LEDs), which can be programmed to display messages to other road users. This can be used to request other vehicles to pull over, indicate a special instruction, or just to display the name of the operating service (e.g. "Police").
+
+
+== Mounting types ==
+
+Emergency lighting may be fitted to several places on a vehicle, depending on the degree of conspicuity required. Beacons and lightbars are often mounted on the roof for high visibility, while other lights may be mounted on the body, in the grille, or in the interior of the vehicle.
+
+
+===  ===
+
+Since their introduction in 1948, rotating beacons have become widely accepted as a means of attracting attention to one's vehicle. Although the use of the single beacon in law enforcement has dropped since the introduction of light bars, they are still used by some police departments, because of their lower cost or due to tradition. One agency that continues to employ traditional red rotating beacons on its patrol cars is the Michigan State Police. Beacons are also occasionally used on construction equipment when a full-sized lightbar would be unnecessary or impractical to attach to the vehicle.
+While many single beacons use rotating lamps or mirrors, others use strobe lights under a translucent dome to provide an omnidirectional flash. Some smaller and low-cost beacons of the latter type, however, are simply a blinking incandescent bulb. LEDs are also used to light some omnidirectional beacons.
+The single beacon is also available with a magnetic mount for situations where permanent mounting is impractical. Examples of such situations would be detectives in unmarked vehicles, volunteer firefighters, or managers at freight yards who use an amber light for safety. These ‘mag-mount’ beacons are often round or teardrop-shaped, and are often referred to as ‘Kojak’ lights after the popular 1970s TV detective who used one.
+
+
+=== Lightbar ===
+
+Originally, this referred to a simple metal bar on the roof of the vehicle upon which agencies would mount two rotating beacons, as well as other components such as sirens and stationary ‘lollipop’ lights. Soon the beacon manufacturers began producing off-the-shelf complete ‘lightbars’ (including in the United States).
+Later, the individual components of the lightbar were integrated into a single contiguous unit, with two elongated domes on either side of a siren enclosure. The extended domes allowed for more rotating beacons, additional mirrors, and fixed-beam lights toward the center to replace the ‘lollipops’.
+Lightbars may now contain fixed, rotating, strobe, or LED-based lights in various configurations and offering programmable flash patterns. They may include a second, lower, tier of lamps, such as clear halogen ‘takedown’ lights towards the front to illuminate the vehicle being stopped, clear side-facing ‘alley’ spotlights, additional amber or red towards the rear for scene protection, or directional traffic advisory arrows. The modern trend of locating sirens on or near the front bumper of emergency vehicles has resulted in many lightbar models eliminating the siren housing in lieu of more lighting.
+Some lightbar variations are specialized to meet certain desires of the agencies utilizing them, such as those using multiple rotating beacons in a ‘V’ pattern to provide additional illumination to the sides of the vehicle, and those designed to hug the roof of a vehicle to minimize air resistance or present a lower profile for ‘stealth’ purposes.
+In Japan, many urban emergency vehicles will have lighting that can be mechanically raised when parked to provide greater visibility and safety for personnel working on the ground.
+
+
+=== Body mounted ===
+
+Some types of light can be mounted on to the outside of the vehicle (usually a permanent install) and these can be used to provide directional lighting in key areas, such as in front for clearing traffic, or to the rear for scene protection. They can also form part of the main lighting arrangement for subtly marked or unmarked vehicles. In this application, the operating service may choose to use lights with clear lenses so as to minimize the possibility of the lights being noticed when not on.
+Common places to mount such beacons include on or in the grille of the vehicle and on the front of the rear view mirrors, where they can gain maximum visibility. In the UK many emergency vehicles have lights on the side of the bonnet, which helps to warn oncoming traffic when pulling out of junctions. These lights are often strobe or LED types, as they have the lowest profile for purposes of attachment.
+
+
+=== Interior mounted ===
+
+A variety of emergency lights may be used in the interior of a vehicle, generally on the dashboard, visor area, or rear deck. Uses range from discreet or temporary lighting for unmarked vehicles and volunteer responders, to additional rear lighting on fully marked vehicles, to a ‘slick-top’ configuration not unlike a full lightbar set.
+Interior lighting is available in a variety of form factors, ranging from flat LED panels under the sun visors, to halogen or strobe lights mounted on the rear deck, to ‘cherry’ or oscillating ‘teardrop’ lights mounted on the dash. These may be permanently mounted and wired into the vehicle's electrical system, or they may be temporarily mounted and plug into the vehicle's cigarette lighter. They are often fitted with shields which direct the light through the window, but prevent reflections in to the cab.
+
+The aerodynamic properties of light bars can be important for police applications, as fuel efficiency and drag are concerns in patrol and pursuit. Because of this, some police cars do not have roof mounted lightbars. These "slick-top" cars mount their emergency lights within the cruiser, generally around the periphery of the windshield or into the leading or trailing edge of the roof. Slick-top police cars also lack the silhouette of a lightbar or beacon, making the car harder to identify as a police vehicle from a distance, especially fore and aft. Because of these visual advantages, these vehicles are sometimes referred to as "stealth" vehicles.
+A key disadvantage of relying solely on internal lighting is the number of lights required to achieve true 360 degree visibility, with most lights usually concentrated front and rear. This can limit the application of vehicles for instances such as scene protection.
+
+
+=== Vehicle integral ===
+Sometimes, the existing lighting on a vehicle is modified to create warning beacons. In the case of wig-wag lighting, this involves adding a device to alternately flash the high-beam headlights, or, in some countries, the rear fog lights. It can also involve drilling out other lights on the vehicle to add "hideaway" or "corner strobes".
+
+
+== Scientific research ==
+
+
+=== Perception ===
+A study at Loughborough University in the United Kingdom showed that strobe lighting conveyed a greater sense of urgency to other road users, with the faster the flash the greater urgency, potentially helping to speed the emergency vehicle through traffic. It also concluded that factors such as flash pattern were important, with simultaneously flashing beacons attracting attention far quicker than alternately flashing versions, although this did increase discomfort glare. In general, as light intensity and the number of beacons present increased, the time it took to gain the attention of other drivers decreased.
+This same study compared different light colors for glare and detection time under both daylight and night conditions. While red and blue both compared favorably with amber for glare under various conditions, some contradictory findings were observed for detection time. When all colors were held at equal intensity, amber had the poorest detection time both daytime and night. However, when the light source was held at constant intensity, the amber filters, which generally let the most light through, had the best detection time.
+
+
+=== Potential hazards ===
+There may be a number of hazards to other road users related to the use of emergency beacons, and these effects should be mitigated as far as possible during vehicle design. These potential hazards include:
+
+Photosensitive epilepsy - This is an epileptic reaction to flashing lights in susceptible persons, which can range in severity from an unusual feeling or involuntary twitch to a generalized seizure. This epileptogenic response can be triggered by lights flashing in the frequency range of 10–20 Hz, regardless of color. While individual light sources used on emergency vehicles generally have much lower flash rates than this, the Loughborough study suggests that such possibilities be minimized. It also notes that emergency workers may report distraction and eyestrain unrelated to epilepsy from working under the lights.
+Glare - A bright light source in a person's field of view can reduce their ability to see other objects.  The effect may be exacerbated by rain, windshields, or eyeglasses.  The study distinguished between ‘disability glare’, where a driver may be temporarily blinded and unable to see hazards in the road, versus ‘discomfort glare’, which is a more general effect from lights which may cause motorists to avert their eyes.  The worst effects for disability glare occurred with amber beacons, strobe beacons, and especially bright lights.
+Phototaxis - This is the so-called ‘moth-to-flame’ effect, where the hypothesis runs that some drivers may be so distracted by the beacons that they are ‘drawn’ to them. The Loughborough study, referencing the February 1998 issue of the U.S. trade journal Tow Times, asserts that there was a lawsuit in the U.S. where a tow operator was found liable for an accident for this reason, though the study authors were unable to locate any supporting scientific research.
+Another documented hazard is an increased risk of ambulance crashes when lights and sirens are used; a large analysis of national EMS data found significantly higher collision odds when warning devices were activated, especially during patient transport. (Watanabe et al., 2018).
+
+
+== Usage by country ==
+The color of a vehicle's emergency lights is useful to denote the type of vehicle or situation, but the relationship between color and service varies widely by jurisdiction.
+By far the most common colors for the core emergency services to use are blue and red, and there are some arguments for using both. One study found that for flashing lights, red was more easily perceived in daylight, and blue at night. Furthermore, red has advantages in haze and fog, while blue stands out against traffic at night. On the other hand, a different study found that red had the quickest detection times at night.
+In most of Europe emergency vehicles use blue lights. However, it is a darker specification blue than used in other parts of the world.
+Red lights are not common in Europe, though they are used in some countries where red has a specific meaning.  Police in Finland, Estonia, Germany and Sweden use a forward-facing red light to indicate that a driver must pull over and stop. In the UK, police cars use blue lights with additional white lights at the front and red lights at the rear to help other road users determine direction of travel. The rear red lights can be switched on and off separately from blue lights to indicate caution. Fire Command units are also equipped with them when being used for command duties. As are certain by-law enforcement and a small selection of private security companies. Austria, Germany and Sweden also use red on fire vehicles to designate the command post; in other countries a single green beacon sometimes designates the command post. In Sweden, a green strobe will indicate a medical command vehicle.  Greece uses red on fire engines, and red along with blue on police vehicles. In Hungary, red is used only along with blue (on right in lightbars and roof integration) by police (including military police and diplomatic escort) and ambulance. In Poland, red is used on designated vehicles, including police and military vehicles, to indicate the beginning and/or end of a convoy (of those type of vehicles).  Until recently the National Police in Slovakia used only blue lights, they have recently started using red and blue lights; Municipal and Military Police used blue lights in Slovakia. In Russia and Belarus, traffic police use red and blue lights, while conventional police along with the rest of the emergency services use only blue lights.
+
+
+=== Argentina ===
+Argentina uses blue for police, red for fire, green for ambulances, and amber for utility vehicles. Blue can be seen on fire appliances (either completely or alongside red lights) as a result of certain vehicles being imported/donated from European countries (Germany, Netherlands, UK) and retaining their original all blue lenses. 
+
+
+=== Australia ===
+
+In Australia, colors are generally regulated at the state level, but there are some commonalities:
+
+
+==== Red and blue ====
+This is used by all State and Federal Police forces, NT Police, Naval Police, Military Police, Air Force Police and Australian Border Force motor vehicles. Red and blue is also used by all State and Australian Defence Force fire and ambulance services. Civilian Ambulance and most fire units across the country use red and blue lights with State Emergency Service motor vehicles in most states being authorised to use the red and blue light combination (WA SES only fit red and blue lights to Priority One Cliff/Vertical Rescue or Road Crash Rescue vehicles, with all others having red only). The NSW Volunteer Rescue Association use these attending road, cave, cliff, swift water, and other rescues. Aviation Rescue Fire Fighting (ARFF) use Red and Blue lights when responding to incidents outside of the airport boundary on public roads. New South Wales also allows red and blue to be used by Transport for NSW traffic commanders and traffic response crews designated as emergency vehicles.
+
+
+==== Red ====
+Red lights signify a risk-to-life situation, and are used alone by Aviation Rescue Fire Fighting (ARFF, when responding to incidents within the airports boundary), Mines Rescue, Red Cross blood/organ transport, St John Ambulance Service and all WA State Emergency Service vehicles that do not perform a special function warranting red and blue lights. Local government rangers that serve as fire control officers typically have red and amber lighting within WA. Red lighting used to be in use for fire engines, ambulances, Patient Transport Service (PTS) ambulances in Queensland (as in most other states until the 1990s) before they changed to red and blue. New vehicles operated by some country/rural fire services have the ability to flash red lights independently from blue to identify that the vehicle is in distress, I.e. experiencing a "burnover".
+
+
+==== Amber ====
+Amber or yellow lights are used by roadside breakdown vehicles, railway companies, security patrol vehicles, tow trucks, road construction/repair motor vehicles and most other utility vehicles. Amber is also used by motor vehicles operating in and around airports and docks, this includes Australian Federal Police and Australian Border Force vehicles which are fitted with additional amber lighting to supplement their red and blue lightbars. Queensland State Emergency Service motor vehicles are only authorized to display amber lights under certain circumstances. Ambulances operated in the Australian Capital Territory often have steady burning amber lights on all four sides of the vehicle. Police security and traffic camera section vehicles operated by South Australia Police are fitted with amber warning lights
+
+
+==== Green ====
+These are used to denote a stationary ambulance, fire or police command motor vehicle. In Queensland it is also used on some Queensland Parks and Wildlife Service (QPWS) fire units along with the amber. Further, in Queensland, some municipal animal control units use a green and amber light combination. In addition to indicating a command point, some Australian fire services, particularly ones that fight rural fires, use green lights to indicate a fill point, I.e. a place where a tanker can fill up with water, like a large water tanker or a pump trailer situated next to a dam/lake. Further to this, some fire services utilise alternating white and green lights to identify a fill point, in order to differentiate from command vehicles. Due to camera speed and red-light enforcement, costly green Hella Surface Mount LED Courtesy Lamps are fitted near the number plates of NSW Ambulances, to indicate that the rapidly flashing emergency lights are also in operation.
+
+
+==== Blue ====
+Blue lights are reserved for emergency motor vehicles in general, such as police, fire, ambulance, State Emergency Service and traffic commanders. Blue by itself is also used by airport emergency vehicles to designate a command vehicle. Historically, blue  by itself was used by all State and Federal Police from the 1960s until the 1990s when all agencies began to switch to a common red/blue mix. In 2018, NSW Police partially reintroduced only-blue lights as a trial on some highway patrol vehicles, which was ultimately  evaluated unsuccessful. Subsequent vehicles delivered to the force were commissioned with  the standard red/blue configuration.
+
+
+==== Magenta ====
+Sometimes referred to as purple, magenta lights are primarily used by the National Heavy Vehicle Regulator (NHVR), heavy vehicle enforcement/escort officers of Transport for NSW, VicRoads and South Australian and Queensland Transport Safety Inspectors. They are also used in combination with amber lights by some council rangers and the New South Wales Ministry of Transport. In Western Australia, magenta is used by the Department of Biodiversity, Conservation and Attraction's ‘HAZMAT Response Unit’. Magenta is also used on some escort vehicles used whilst escorting large mining equipment to the north of Western Australia. Within Queensland, vehicles utilised by conservation officers and forest officers under the Queensland Parks and Wildlife Service may be fitted with magenta lights as well as sirens. In addition, fisheries officers in some states also use magenta for enforcement duties.
+
+
+==== White ====
+White lights are used on most newer emergency vehicles, both as an extra color on lightbars and in the form of ‘wig-wag’ headlights.
+Many police motor vehicles, and less often other emergency services, also fit LED matrix variable message displays to vehicle lightbars. Such message bars used in New South Wales by the police and fire brigade are capable of displaying numerous messages warning motorists of various hazards or dangers.
+
+
+=== Austria ===
+
+All emergency vehicles in Austria use blue emergency lights. While strobe and rotating lights used to be the most common types, LEDs have been implemented in most new vehicles. Amber coloured lighting is used as warning lights on vehicles such as construction and garbage collection trucks. Vehicles by electric, gas, and public transport companies (e.g. Wiener Linien and Wiener Netze) often have LEDs that can distribute both blue and amber light depending on their use and appear grey when not in use.
+
+
+=== Belgium ===
+Belgian law prohibits red lights facing forward and therefore emergency vehicles normally only use blue lights (red lights are allowed at the rear). Other agencies and authorities that are permitted to carry blue lights on their service or intervention vehicles include the customs administration, the military police, the service for the removal and destruction of explosive devices, the governors of the provinces, the civil defense service, the security service of the railroad network, Infrabel and utility companies.
+
+
+=== Bahrain ===
+Blue is used for police and fire trucks. Red/red blue combination is used for ambulances. Amber/yellow lights are used for tow trucks, security, or construction vehicles
+
+
+=== Brunei ===
+Blue is used for police, red for ambulances and combination of red and blue for fire trucks. Yellow is used for buses and trucks such as pick ups and tow trucks.
+
+
+=== Canada ===
+
+Generally, red and white are used for emergency vehicles, amber for parking/bylaw enforcement, construction, utility vehicles, Amber and White for security vehicles, and green or red for volunteer firefighters as per various Provincial legislations.  Blue is used, along with red, for Police/Peace officers, as well as for snow removal vehicles in Ontario (with Amber for Municipal snow removal and amber and blue for Saskatchewan, Alberta). Purple is used for a funeral.
+Police now use both red and blue Canada-wide (except where local laws prohibit), including Ontario (thanks to successful testing in Toronto and Ottawa, and changes in the provincial traffic act), where the color blue was only used for non-emergency work. Blue flashing lights are still permitted on snow removal vehicles in Ontario, as long as they are not used in conjunction with flashing red lights.
+Some provinces restrict municipal peace officers (the exact title varies by province) to a different color; for instance, red-only in Québec, and amber in Ontario. However, Ontario does permit certain types of provincial enforcement officers, such as Ministry of Transportation, red lights.  Officers appointed to enforce the Highway Traffic Act and other statutes use red or red and blue lights as well, such as Ministry of the Environment, Ministry of Natural Resources, City of Yellowknife Municipal Enforcement Division, Iqaluit Municipal Enforcement Dept, Alberta and Saskatchewan Peace officers, University Constables and others. White flashing lights are common as a supplemental light on emergency vehicles, particularly for fire and ambulance vehicles.
+In New Brunswick, Green is reserved for EMO Command post.  Volunteer firefighters may receive special license plate size markings (red letters on a yellow background) to be displayed in place of a front license plate, or in the window of said vehicle, however they cannot use any flashing lights on their private vehicles whatsoever.
+Manitoba only allows red emergency lights for Volunteer Firefighters' Personally Owned Vehicles, sirens are not permitted. Special personal vehicle Firefighter license plates are also available for those Responders (and retired members) that desire them on a departmental sign-off approval basis by local Fire Departments and through Manitoba Public Insurance (MPI). Firefighters' Personally Owned Vehicles are considered as emergency vehicles under Manitoba Law, and may break normal traffic and road rules, and disregard traffic and road signs, like speed limits, red traffic lights, etc. Traffic must pull over for a personally owned volunteer fire vehicle with red lights flashing.
+Saskatchewan allows red lights with sirens or red and blue lights with sirens for the Personally Owned Vehicles of firefighters and emergency medical first responders. They may receive authorization to do so if their local municipality created a local bylaw that permits the use of red lights with sirens or red and blue lights with sirens in Firefighters' Personally Owned Vehicles. Firefighters or emergency medical first responders who are permitted to use red lights with sirens or red and blue lights with sirens in their personal vehicles must undergo a special training course called the SEVO (Saskatchewan Emergency Vehicle Operator's) course. Firefighters or medical responders' Personally Owned Vehicles are treated as emergency vehicles under Saskatchewan law, meaning that they can disregard, ignore, violate, and break normal traffic and road rules and signs, such as exceeding the speed limit, driving on the wrong side of the road, going past a red traffic signal, etc. Traffic must pull to the right and stop for a personally owned volunteer fire or medical responder's vehicle.
+Quebec allows red for off-road vehicles used within an off-road trail by trails security officers.
+Utility vehicles generally use amber. Ontario and Newfoundland use blue lights for snowplows, while Alberta uses amber and red for snowplows, and has a public awareness campaign advising motorists that “flashing amber and red means snowplow ahead”.  Alberta also allows red lights on certain classes of utility vehicles, such as natural gas utilities which may need to disconnect a gas line in an emergency.
+While funeral vehicles may also use amber, more recently, some funeral vehicles in Ontario, and more recently Alberta; have begun using purple lights for identification.  Often, as a courtesy, motorists yield to funeral processions. However, they are not required to by law.
+After a successful one year pilot project in Alberta, in which an exemption allowed for the use of blue lights for tow truck operators (and related roadside support vehicles), the Alberta Department of Transportation further extended the exemption that allows for the use of blue lights on tow trucks for another 5 years, until February 29, 2028. Tow truck & support vehicle operators employing blue flashing lights must install and operate them in tandem with flashing amber lights, blue lights alone may not be used. The flashing blue lights may only be used when stopped.
+
+Red and blue: police; and ‘other non-police law enforcement’ in all provinces and territories.
+Red: Fire Department, Volunteer FD responders in certain Provinces (Manitoba, Prince Edward Island, Saskatchewan); other non-police law enforcement in the provinces of ON and QC and search and rescue vehicles in BC.
+Red and white: Emergency Medical Services, St. John Ambulance and private ambulatory services; police services that have not changed over to Red and blue
+Blue: Public works vehicles in Newfoundland and Labrador
+Amber and blue: snow plows - Manitoba and Ontario (see TAC Snow Removal Equipment Visibility Guide - July 2015 ISBN 978-1-55187-574-3). Stationary tow trucks & roadside support vehicles - Alberta.
+Amber: construction and utility; funeral homes; semi-trucks amber marker lights and semi-trucks with big and long trailers; airport service vehicles (excludes emergency vehicles); private snow removal vehicles (Ontario); Canadian Automobile Association Emergency Assistance vehicles; snow removal (Nova Scotia).
+White: Certain railroad-related machines, like fueling tankers, locomotive fuelling service-stations, track maintenance and switching engines, may also use a flashing white light.
+Purple: funeral processions - British Columbia, Ontario, Quebec, Alberta, Manitoba, Nova Scotia, Newfoundland and Labrador, and Prince Edward Island.
+Green: is now being used by security agencies. It is also being used by emergency service volunteers in certain provinces (including St. John Ambulance in Ontario). Green may also be used by stopped Emergency Vehicles to denote a command vehicle or the site commander, New Brunswick EMO Command post. Volunteer Fire Fighters (Ontario, Quebec, Alberta).
+White/clear: mall security (Ontario); university campus security (Ontario)
+
+
+=== Chile ===
+According to CONASET (Comisión Nacional de Seguridad del Tránsito) regulations, all emergency vehicles in Chile must be outfitted with emergency lighting, both to identify the agency they belong to and to use their right of traffic in specific situations. Some non-emergency or law enforcement vehicles are also permitted to use special lighting equipment but only during transportation or normal operations.
+
+Red: Historically used by Carabineros de Chile as their main color for emergency lighting. Since 2018, it is being phased out as the main color for police vehicles and it is mostly used by fire trucks and older ambulances.
+Green: Used by firefighter departments in cities like Santiago, Rancagua, etc. Also used by Gendarmeria de Chile for their prisoner transport vehicles.
+Amber: Non-emergency vehicles like school Buses, tow trucks, forklifts and construction equipment. Under current regulations, these are the only approved civilian uses if not used with other combined light colors. Some restored and or newer firefighting trucks also carry wig-wag or support lighting equipment in this color. Municipal patrol/community outreach vehicles tend to also use this color if equipped with lightbars.
+Blue: Used mainly by Policia de Investigaciones de Chile as their main lighting color on their vehicles. Fire-fighting equipment imported from European fire brigades (mainly Germany) also uses blue lighting.
+Red and Blue: Ambulances working with local hospitals and SAMU services. Firetrucks also use combined lightbars on this set of colors. Patient transport vehicles working with hospitals and private clinics are authorized to use LED-type stripes on their windshields but no roof mounted equipment.
+Red and Green: The current combination used by Carabineros on their newer patrol vehicles. Red is used as a main color during emergency procedures, prisoner transport and other situations that might warrant its usage. Green is used during routine patrol situations or routine incident patrols or traffic control.
+Red, White, Green: Alternate set of patterns used by Carabineros on emergency situations, like high-speed pursuits.
+Blue and Amber: Color pattern sometimes used by municipal guards or community outreach programs in cities like Puerto Montt.
+White and Green: Used by Carabineros on patrol bicycles used in urban and beach settings.
+
+
+=== China ===
+Red and Blue: Fire department, some ambulance vehicles, most police vehicles.
+Red: Police motorcycles, some police vehicles, volunteer firefighters, railway company, Red Cross Society of China, local government.
+Amber: Construction/repair/road cleaning vehicles, snow plows, highway maintenance vehicles, electric power company, slow-going, gas supplier, security company.
+Blue: ambulance vehicles.
+
+
+=== Colombia ===
+
+Under Colombian law, emergency vehicles are authorized to use lights and siren to demand priority in traffic. However, rather unusually, it is not specified what types of lights and sirens can be used. Since emergency vehicles are usually imported from other parts of the world, one can see a great variety of light colors and siren types in Colombia. Since most law enforcement duties are consolidated in the National Police, there is some uniformity in police vehicles. Until the early 1990s, these police vehicles were equipped with yellow lights, although today they are equipped with a single red and blue LED lightbar on the roof, and sometimes supplementary red, white, and blue grille lights. Other, more minor law enforcement vehicles (Military Police, CTI, UNP) generally follow the same scheme.
+Fire trucks are generally imported from the US, and therefore primarily use red lights although European-style fire trucks with blue lights can sometimes be seen and, more rarely, yellow lights as in Spain.
+Like the US, ambulance service in Colombia is often contracted out to private companies, and some hospitals operate their own ambulance services. These different services outfit their vehicles differently, so there is little uniformity. Also, many ambulances are imported from other countries and retain the lighting schemes of their country of origin. Most ambulances use red or red and white light combinations. However, ambulances operated by the National Police and the Army are equipped with red and blue lights. Some ambulances can be seen with green lights, meaning they were imported from Argentina where ambulances always use green lights. Others still can be seen with yellow lights, like in Spain.
+As in most of the world, utility vehicles usually use flashing yellow/amber lights.
+Although only emergency and utility vehicles are allowed to display flashing colored lights, this law is usually not enforced and it is common to see private vehicles customized with colored lights. Taxis commonly display flashing blue lights as decoration, although some taxi drivers install sirens onto their vehicles in order to get around traffic. Many busetas (the traditional, unregulated bus systems in many urban areas) and chivas (rural, informal, public buses) also display colorful flashing lights.
+
+
+=== Czech Republic ===
+
+Emergency vehicles are permitted to display blue or combination of blue and red emergency lights and an audible warning signal (such as a siren) pursuant to § 41 of Act No. 361/2000, which grants them the ability to ignore certain traffic laws.
+Combination of blue and red lights and sirens can be fitted to vehicles classified for primary emergency services, as follows:
+
+the Ministry of Interior, used by the National police, and identified by special legislation,
+providers of emergency medical services, providers of medical transport services and providers of transport of urgent care patients,
+fire departments, including volunteer departments,
+Blue lights and sirens can be fitted on vehicles of:
+
+the Prison Service,
+military police designated by special legislation,
+the police of Czech National Bank,
+Municipal Police, as determined by municipality,
+mine rescue service,
+gas installation emergency services,
+Armed Forces military rescue units, carrying out civil protection duties,
+the customs administration, as marked by special regulation,
+vehicles of cabinet ministers, president, chairman of the senate, chairman of the chamber of deputies, and
+Intelligence services, transporting of carriers of classified information or persons to whom they provide protection.
+Persons driving an emergency vehicle must be 21, and are restricted by law from eating, drinking, or smoking while operating. White flashing lights can be used as a supplementary color in lightbars, and must face forward.
+Amber lights are used for non-emergency warning on many different vehicles - e.g. road construction vehicles, heavy transports, tow trucks, and municipal services.
+It is illegal to use blue emergency lights or sirens by an unauthorized vehicle on the public way.
+Other colors for flashing lights or beacons are not allowed.
+The most commonly seen lightning (and siren) equipment comes from Whelen, HOLOMY, Federal Signal and others.
+
+
+=== France ===
+
+
+==== Blue ====
+The main colour for emergency service vehicles is overwhelmingly blue, although there is also widespread use of flashing (white) headlights, and many police vehicles have a set of rear-facing amber flashing lights to indicate that the police car is stopped or to indicate caution.
+When responding, emergency vehicles (including Police cars) are required to have, at least, one -360 degrees visible- blue light on the roof.
+French law strictly states what kind of blue lights and sirens an emergency vehicle can display, with 2 different categories.
+
+The first category ( priorité de passage = pass priority) includes Fire, local and national Police, Gendarmerie, Customs, Penitentiary service, public EMS (SAMU), private ambulances under SAMU contract and government civil defence. These vehicles must use two-tones sirens and beacons with a rotating effect, and/or lightbars with flashing or rotating effects. They can also use two additional blue, flashing, front-facing lights.
+The second category ( facilité de passage = ease of passage)includes other private ambulances, blood/organ transport, railroad security, snow plows, highway maintenance/safety and electricity/gas units which respond to incidents and Banque de France transport trucks. These vehicles must only use three-tones sirens (except snow plows) and beacons with a flashing effect, and/or lightbars with flashing effects.
+
+
+==== Amber ====
+For any emergency vehicle, amber lights can be used with or without blue, to warn other drivers the emergency vehicle is stopped or slow. Non-emergency vehicles allowed to use amber include agricultural, construction, utility, oversized and oversized escort vehicle, tow and airport vehicles. French emergency vehicles can also be equipped with BLR (barre lumineuse de redirection = traffic advisor) with light going from left to right, from riight to left or from the center toward the sides. But only Police, gendarmerie and certain other services can used them. Fire, ambulance, civil security association, ... cant used this dirrectional trafic advisor and can just be equipped with regualar amber flash to inform their presence to the incomming traffic. 
+
+
+==== Green or red ====
+These are not considered emergency lights, but are often used on the roof of command vehicles at the scene of incidents. In case of a soprtive road sporting event, organisation and safety vehicle are authorized to be equipped with a red rotating beacon or red emergency lights (tour de france, ...). Presidential escort and security vehicle cand also be equipped with blue and red lights.
+
+
+=== Germany ===
+
+Only emergency and police vehicle may use blue lights. This includes firefighters, rescue services, emergency response vehicles for public utilities and civil defense units. All other kinds of blue lights (e.g. car floor lighting or cab interior lights), including reflective stickers or paintings, are illegal on public roads. Flashing blue lights and two-tone horns may only be used by authorized vehicles in case of emergency and order all other vehicles to make way, since these vehicles have the absolute right of way. Blue lights alone may be used to secure the site of an accident (or a standing emergency vehicle). Sometimes, columns of emergency or police vehicles use blue lights (without the two-tone horns) to make the column more visible to other vehicles.
+Blue and yellow are the only colours of flashing lights legal for use on moving vehicles. Other colours, such as red or green are sometimes used to show vehicles of special functions, such as incident command, when stationary.
+German police lightbars often have ‘POLIZEI’ written in white over the dome, and usually incorporate an LED text display that can read, in mirrored writing if towards the front, ‘HALT POLIZEI’ or ‘BITTE FOLGEN’ (‘please follow’), to signal drivers to pull over. In the newest generation, the text display changes between German and English (HALT POLIZEI → STOP POLICE and BITTE FOLGEN → FOLLOW ME).
+
+
+=== Greece ===
+Police used to have blue-colored emergency lights but after a recent restock of vehicles, now the use of both blue and red color is usual. Fire Departments make use of red only emergency light while ambulances either use red or both colors. Regulation also states that the Military as well as vehicles carrying politicians can make use of a single rotating blue light at the roof. Every other individual and/or company may use yellow lights for either warning or emergency. Special groups like Emergency Response teams and agents may also include emergency lights on their private vehicles in case of an emergency when not in active duty. All utility vehicles such as construction related, tow trucks must be equipped with a yellow-colored emergency light bar on the top, clearly visible from the front and rear side. The same applies for private security firm vehicles, that are in generally treated like typical private cars.
+
+
+=== Hong Kong ===
+Under Hong Kong Law, Chapter 374G of the Road Traffic (Traffic Control) Regulations: Section 46 Giving way to animals, police vehicles, ambulances, etc., drivers must yield to vehicles which are sounding siren and/or flashing light bars.
+
+Red and blue: Hong Kong Police Force
+Red only: Hong Kong Fire Services Department (except ambulance and EMS vehicles)
+Blue only: Ambulances and other EMS vehicles, whether operated by Fire Services Department, Auxiliary Medical Services, or Hong Kong St. John Ambulance; Customs and Excise Department, Hong Kong Correctional Services
+Amber only: Utility vehicles, Civil Aid Service, all vehicles in the air-side of the airport (for pilots' visibility), Hong Kong Immigration Department vehicles, Public Facilities Cleaning vehicles, Road engineer vehicles
+
+
+=== Hungary ===
+
+
+==== Blue lights only ====
+These are used by police, ambulance service, emergency blood transport, fire brigade, emergency response teams (public services), correction facilities.
+
+
+==== Blue and red ====
+Used on most police and ambulance, and on some types of fire vehicles, but red is to be used only in combo with blue. Ambulances usually have large integrated roof corner flash lights, 3 blue ones and 1 red at front right position, and 3-5 or more smaller red/blue flash lights on mirrors, hood, grille, side and back, mounted and used in a zig-zag pattern. Separately-mounted external lightbars on ambulances are rare, used just on doctor's cars and older vans. Police cruisers usually have a lightbar similar to that of German units (Hella 3) with red and blue lights (red on right, like on ambulances), a blue flash behind the windscreen, and additional blue flash lights in the grille. Since Dec 2017, new police lightbars feature integrated LED matrix to display messages to front (mirrored) and rear, alternatively changing text in Hungarian and English. Some police units often use additional lighting, e.g. strobe lights, alternating headlight flash, behind-windshield blue/red lights. Detachable blue flash lamps are occasionally used by unmarked cars of special police forces, by personal transport services for government members, and diplomatic convoy/escort vehicles.
+
+
+==== Amber ====
+Amber or yellow flashing lights and lightbars are for warning some special attribute (e.g. oversized, slow, parking at unexpected places etc.) of vehicles like garbage trucks, road cleaning/control/repair, snow plow, car assistance services, construction, transporting dangerous materials etc. Amber/yellow lights do not grant traffic privileges, except to go in the opposite direction in one-way streets or driving on the opposite side in some cases, e.g. road cleaning.
+
+
+=== Indonesia ===
+Under the Indonesian Legislation number 22, year of 2009, section 59 the colors and users of lightbars are:
+
+Blue: Indonesian National Police and escort units
+Green: Municipal Police (Indonesia)
+Blue and Red: used by certain Ambulances
+Red: Ambulance, fire brigade, Hearse, Indonesian Red Cross Society, Indonesian National Armed Forces  escort, and Search & Rescue units
+Amber: Tow Trucks, Special Freight Vehicles (Flammable cargo, Heavy and long vehicles, oversized vehicle and their pilot vehicles), Public Facilities Cleaning vehicles, Road engineer vehicles, and highway maintenance vehicles
+
+
+=== Ireland ===
+
+
+==== Blue lights ====
+Usage of emergency vehicle lighting is restricted in Ireland through the Road Traffic Lighting of Vehicles (Blue and Amber Lamps) Regulations 2020.
+The main colour for emergency service vehicles is overwhelmingly blue, although there is also widespread use of flashing (white) headlights, and many police vehicles have a set of two rear-facing red flashing lights to indicate that the police car is stopped or to indicate caution.
+The use of blue lights not exceeding 50w are limited to vehicles being used:
+
+by a member of the Garda Síochána in the performance of his or her duties;
+by a pre-hospital emergency care service provider, recognised by the Pre-Hospital Emergency Care Council established by the Pre-Hospital Emergency Care Council (Establishment) Order 2000 ( S.I. No. 109 of 2000 ), in the provision of an ambulance service;
+by a prison officer of the Irish Prison Service in the performance of his or her duties, provided that, at the time it is used, the vehicle is registered by the Irish Prison Service under section 131 of the Finance Act 1992;
+by a fire authority, within the meaning of the Fire Services Act 1981 (No. 30 of 1981), as a fire brigade vehicle, including a vehicle used by a senior fire officer (being a fire officer not below the grade of Assistant Fire Officer (Prevention) but including the grades of Second Officer and Third Officer) in the performance of his or her duties as such an officer;
+by a member of the Irish Coast Guard in the performance of his or her duties, provided that the vehicle, which may be used with or without a trailer, is at the time it is used registered by the Irish Coast Guard under section 131 of the Finance Act 1992;
+by a member of the Military Police Corps in the performance of his or her duties, provided that the vehicle is marked as a Military Police Corps vehicle and, at the time it is used, is registered by the Minister for Defence under section 131 of the Finance Act 1992;
+for the delivery or collection of human transplant organs, human blood or human blood products.
+
+Although not specifically linked to the use of warning beacons, the police, fire brigade and ambulance services (but not the other emergency services listed above) may also choose to allow their drivers to claim legal exemptions from most motoring regulations, such as being able to treat a red traffic light as a give way sign, exceeding the speed limit, passing the wrong side of a keep left/right sign, or parking in restricted areas.
+No qualification other than a driving licence is legally required to use blue lights. However most organisations will insist that their drivers are trained in emergency driving techniques. In 2014 the Emergency Services Driving Standard was launched with the backing of all major emergency services.
+
+
+==== Sirens ====
+The right for emergency vehicles in Ireland to use sirens is regulated by the Road Traffic (Requirement to have Audible Warning Devices on Vehicles) Regulations 2011.
+The following vehicles may be permitted to use a siren:
+"(a) by a member of the Garda Síochána in the performance of his or her duties,
+"(b) as a fire brigade vehicle,
+"(c) by persons providing an ambulance service,
+"(d) by the Irish Prison Service,
+"(e) as an Irish Coast Guard vehicle, with or without a trailer, or,
+"(f) for the delivery or collection of human transplant organs, human blood or human blood products,
+"(g) as a Marked Military Police Vehicle"
+
+
+==== Amber lights ====
+Amber lights grant no priority in traffic and exist purely to advertise the vehicle's presence.
+The following vehicles may use amber flashing lights on public roads:
+
+as a breakdown vehicle for towing broken-down mechanically propelled vehicles, trailers or semi-trailers to the nearest convenient place of safety or repair and includes a vehicle used in connection with and in the immediate vicinity of a breakdown;
+as a road-clearance vehicle;
+as a road-works vehicle in connection with the construction, maintenance and improvement of roads or in connection with the provision and maintenance of water supplies, sewerage and drainage services;
+by a local authority (within the meaning of the Local Government Act 2001 ) or other person authorised by a local authority in the collection and disposal of refuse;
+in the provision or maintenance of telephone services or of gas or electricity supply;
+as a Customs and Excise patrol vehicle by an official of Customs and Excise in the performance of his or her duties as such official; or
+as an agricultural tractor or self-propelled agricultural machine (except vintage agricultural tractors used solely for vintage rallies or display).
+An amber flashing beacon is compulsory for any vehicle running 'Airside' on any airport. Any vehicle not so fitted, such as an ambulance responding to a medical emergency on an aircraft, has to be accompanied by one so fitted.
+
+
+=== India ===
+
+In 2017, the Supreme Court of India issued a ban on the use of all types of beacon lights on vehicles, except for emergency services such as ambulances, fire trucks, and police vehicles, which can use multi-colored lights on vehicles. The reason behind this ruling was that the use of beacon lights had become a symbol of status in the country, leading to reckless driving and an increase in accidents.
+Since 2017, sirens and red or blue flashing lights on VIP vehicles across the country have been banned in India, including those of the President, Vice President and Prime Minister. Earlier, red or blue beacon lights were used on VIP vehicles across the country, including by the president, vice president, prime minister, governors, chief ministers, and bureaucrats.
+The Supreme Court of India ruled in favor of restricting the use of red beacon lights in December 2013 and asked the Central Government to amend the Motor Vehicle act accordingly, and the Government decided to remove beacon lights from all vehicles except emergency services.
+As per the notification of Ministry of Road Transport and Highways (MoRTH), the use of these multi-coloured beacon lights is limited to emergency situations or when performing official duty. The vehicles that are allowed to use these multi-coloured lights include police vehicles used for the purpose of maintenance of law and order and emergency; vehicles used by fire and rescue department; ambulances, and other vehicles used for disaster management duties including Earthquake, Landslide, Flood, Cyclone, Tsunami and manmade disasters including nuclear chemical disaster and biological disasters.
+
+Red:  Military Police Vehicles (Indian Naval Police, Army, Airforce Police), Pilot and Escort Vehicles, VVIP Security, Fire and Rescue
+Red and Blue and White (Multi-colored): Emergency Vehicles on duty (Including Police, Paramilitary Forces, Defence forces, CAPFs), Fire and Rescue Service Vehicles, Ambulances, Duties relating to disaster management (vehicles of Fire and Rescue, NDRF, Civil Defence, SDRFs, etc.) Vehicles on duty for the maintenance of law and order (Police, Paramilitary Forces, etc.). Almost State Police Departments use Multi-colored red, blue and white lights. Some police depts still use Blue beacon lights. Maharashtra State Police use Amber Lights on their police vehicles. As per Indian law only Multicolored (Blue, red, White) lights can be used in police, ambulance, other emergency vehicles. Other Law Enforcement agencies Such as State Excise Departments, State Transport Departments, Forest and wildlife departments use Multi-colored lights on their vehicle while on duty. Recently Government of Kerala granted permission to its State Electricity Department (KSEB) for use of Multi-colored lights on official vehicles.
+Amber: Vehicles in the Airports, Central Industrial Security Force -CISF Vehicles, Construction equipment vehicles, utility vehicles, etc.
+
+
+=== Italy ===
+According to Italian law, only blue or amber lights are allowed as warning lights on vehicles. 
+
+
+==== Blue lights ====
+Blue lights are reserved for emergency vehicles such as the ones used by national and local police, Carabinieri, Guardia di Finanza, ambulances, fire engines, and government VIPs on duty.
+
+
+==== Sirens ====
+According to Italian law, to indicate an ongoing emergency, the combined use of blue lights and sirens is necessary. The use of blue lights without a siren is not codified in Italian law; steady blue lights, without siren, are nonetheless commonly used to enhance on-road visibility of the emergency vehicle and to signal passers-by that the vehicle is on duty.
+
+
+==== Amber lights ====
+
+[…]

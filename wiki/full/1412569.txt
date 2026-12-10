@@ -1,0 +1,32 @@
+A split pin, also known  as a cotter pin, or cotter key in the US, is a metal fastener with two tines that are bent during installation, similar to a staple or rivet. Typically made of thick wire with a half-circular cross section, split pins come in multiple sizes and types.
+The British definition of "cotter pin" may include the equivalent to US term "cotter". To avoid confusion, the term split cotter is sometimes used for a split pin. A further use of the term "cotter pin" is the "crank cotter pin" used to lock bicycle pedal cranks to the bottom bracket axle. These are not "split" at all and are wedge shaped.
+
+
+== History ==
+The cotter pin was invented by Ira J. Young of the Wire Manufacturing Company in St. Louis, Missouri in 1912. He filed two patents for machines to make the fastener that year.
+
+
+== Construction ==
+
+A new split pin (see figure A) has its flat inner surfaces touching for most of its length so that it appears to be a split cylinder (figure D). Once inserted, the two ends of the pin are bent apart, locking it in place (figure B). When they are removed they are supposed to be discarded and replaced, because of fatigue from bending.
+Split pins are typically made of soft metal, making them easy to install and remove, but also making it inadvisable to use them to resist strong shear forces. Common materials include mild steel, brass, bronze, stainless steel, and aluminium.
+
+
+=== Types ===
+
+The most common type of split pin is the extended prong with a square cut, but extended prongs are available with all of the other types of ends. The extended prong type is popular because the difference in length of the two tines makes it easier to separate them. To ease insertion into a hole the longer tine may be slightly curved to overlap the tip of the shorter tine or it is beveled.
+Hammer lock split pins are properly installed by striking the head with a hammer to secure the pin.  This forces the shorter tine forward, spreading the pin.
+Types include standard, humped and clinch.
+
+
+=== Sizes ===
+The diameters of split pins are standardized.
+
+American split pins start at 1⁄32 in and end at 3⁄4 in. Metric conversions in the table below are approximate.
+
+
+== Applications ==
+
+Split pins are frequently used to secure other fasteners, e.g. clevis pins, or to secure a castellated nut, or, infrequently, as a low-tech shear pin.
+Split pins are cheaper but less reusable than linchpins, and provide less strength but easier to install/remove than spring pins.
+Cotter pins are also occasionally used to attach Cap badges to their respective headwear.

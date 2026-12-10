@@ -1,0 +1,25 @@
+The Attachment Unit Interface (AUI) is a physical and logical interface defined in the IEEE 802.3 standard (additionally published in FIPS PUB 107) for 10BASE5 Ethernet and the earlier DIX standard. The physical interface consists of a 15-pin D-subminiature connector that links an Ethernet node's physical signaling to the Medium Attachment Unit (MAU), sometimes referred to as a transceiver. An AUI cable can extend up to 50 metres (160 feet), though often the MAU and data terminal equipment's (DTE) medium access controller (MAC) are directly connected, bypassing the need for a cable. In Ethernet implementations where the DTE and MAU are combined, the AUI is typically omitted.
+The IEEE 802.3 specification officially defines the AUI as an interconnect between a DTE and the MAU. However, devices like the DEC Digital Ethernet Local Network Interconnect (DELNI) provided hub-like functionality using AUI-compatible connectors. Additionally, under certain conditions, it was possible to directly connect two AUI devices without the need for transceivers using a crossover cable.
+AUI connectors became increasingly rare in the early 1990s as computers and hubs directly integrated the MAU, especially with the rising adoption of the 10BASE-T standard. This shift led to the decline of 10BASE5 (thicknet) and 10BASE2 (thinnet), which made use of the interface. The electrical AUI connection remained internally within equipment for some time. Transceivers with an AUI connector were also used by 10BASE-FL Multimode fiber.
+With the introduction of Fast Ethernet, the AUI interface became obsolete and was replaced by the media-independent interface (MII). Subsequent Ethernet standards, such as Gigabit Ethernet and 10 Gigabit Ethernet, introduced the GMII and XGMII interfaces, respectively. A 10 Gigabit Ethernet interface, known as XAUI, was developed to extend the operational distance of XGMII and reduce the number of interface signals.
+A smaller variant called the Apple Attachment Unit Interface (AAUI) was introduced on Apple Macintosh computers in 1991, and was phased out by 1998.
+
+
+== Modes ==
+The AUI can operate in both normal mode and monitor mode. In normal mode, it functions as a direct connection between the DTE and the network medium. Monitor mode, an optional feature, isolates the MAU's transmitter from the medium while allowing the DTE to observe network activity. This mode is useful for diagnostic and monitoring purposes without impacting the physical medium.
+
+
+== Signaling and control ==
+The AUI uses Manchester encoding for data transmission, which ensures clock synchronization without requiring a separate timing signal. The data and control circuits operate independently and are self-clocked. Control signals coordinate communication between the DTE and MAU, enabling error signaling, MAU isolation, and medium access requests.
+
+
+== Connector and signals ==
+An AUI connector is a DA-15 (D-subminiature) type, where the DTE side has a female connector and the MAU side has a male connector.
+The connector often uses a sliding clip instead of the typical thumbscrews found on D-connectors, allowing the DTE and MAU to be directly attached, even when their size or shape would not accommodate thumbscrews. However, the clip mechanism is sometimes considered awkward or unreliable.
+In the case of incompatible fittings, the jackposts or sliding clip can be unscrewed and replaced, or adapter dongles and cables can be used.
+Electrically, the AUI's differential signals are designed for use with a 78 Ω cable and can transmit data between DTE and MAU at 10 Mbps over the standard's specified 50-meter length.
+AUI drivers and receivers are required to tolerate wiring faults without permanent impairment of the pair. Signal jitter is controlled to within 1.5 nanoseconds across the interface.
+
+
+== Pinout table ==
+The DA-15 pinout is specified by the IEEE 802.3 standard and describes four differential pairs:

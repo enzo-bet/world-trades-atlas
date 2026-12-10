@@ -1,0 +1,59 @@
+The Canon RF lens mount is an interchangeable-lens mount developed by Canon for its full-frame mirrorless interchangeable-lens cameras, and featured first by the EOS R, followed by the EOS RP. The RF mount was announced in September 2018. In May 2022, Canon announced APS-C EOS R cameras (the EOS R10 and EOS R7) and RF-S lenses designed for these cameras.
+The RF mount allows for the use of Canon EF and EF-S mount lenses using one of three Canon-made lens adapters. When an RF-S or EF-S lens is attached, however, the camera will only function as an APS-C camera, not a full-frame camera.
+The "RF" retroactively stands for "Re-Imagined Focus".
+
+
+== Details ==
+Canon full-frame cameras have used the EF lens mount since 1987. The RF mount's inner diameter is the same at 54 mm, while its flange focal distance, at 20 mm, is shorter than that of the Canon EF and EF-S mounts at 44 mm and longer than the EF-M mount at 18 mm.
+An EF-EOS R lens adapter enables Canon EF, EF-S, TS-E and MP-E lenses to be used on cameras that have the RF mount. The three adapters have differing features:
+
+Mount Adapter EF-EOS R
+Control Ring Mount Adapter EF-EOS R – the Mount Adapter EF-EOS R with a lens control ring
+Drop-In Filter Mount Adapter EF-EOS R – the Mount Adapter EF-EOS R with the ability to use drop-in filters, either a variable neutral density (V-ND) filter or circular polarising (C-PL) filter, and a clear (CL) filter, released in 2019.
+If an EF-EOS R Mount Adapter is used to mount an EF-S lens, the image will have to be cropped by 1.6x due to the smaller image circle on EF-S lenses.
+
+
+== Cameras ==
+All Canon EOS R-series cameras utilize the RF lens mount, starting with the EOS R. In addition, the following digital movie cameras in the Cinema EOS series utilize the RF mount:
+
+Canon EOS C50
+Canon EOS C70
+Canon EOS C80
+Canon EOS C400
+In 2022, Canon licensed the RF lens mount to Red Digital Cinema, allowing the company to use the lens mount on the following cinema cameras:
+
+RED Komodo 6K
+RED Komodo-X
+RED V-Raptor [X]
+RED V-Raptor XL [X]
+
+
+== Lenses ==
+
+When Canon announced its first R-series body, it announced four new RF-mount lenses:
+
+RF 24–105mm f/4 L IS USM
+RF 28–70mm f/2 L USM
+RF 35mm f/1.8 MACRO IS STM — 0.5× maximum magnification.
+RF 50mm f/1.2 L USM
+In conjunction with the February 2019 announcement of the entry-level full-frame EOS RP, Canon announced six additional lenses would be released by the end of that year, although it did not indicate release dates for any of them:
+
+RF 85mm f/1.2 L USM
+RF 85mm f/1.2 L USM DS — Same as the above, except includes "defocus smoothing" technology intended to improve bokeh. According to Canon, the effect is similar to that of an apodization filter, but achieved through special lens coatings instead of a filter.
+RF 24–240mm f/4–6.3 IS USM
+RF 15–35mm f/2.8 L IS USM
+RF 24–70mm f/2.8 L IS USM
+RF 70–200mm f/2.8 L IS USM
+In 2022, Canon introduced the first RF-S lenses (the RF-S 18-150mm and the RF-S 18-45mm) for APS-C sensors, together with the R7 and R10 camera bodies with the first built in APS-C sensors in the R-System. Unlike EF-S mount lenses, RF-S lenses can be mounted on full-frame camera bodies; the camera body will automatically crop the image to fit the smaller image circle of the mounted lens.
+RF-mount lenses are not compatible with EF, EF-S or EF-M mount camera bodies.
+
+
+=== First-party lenses ===
+
+
+==== Timeline ====
+
+
+=== Third-party lenses ===
+Note: The Samyang, Yongnuo, and Viltrox autofocus lenses are discontinued due to requests by Canon. 
+Currently, Canon allows third parties to produce manual-focus lenses, as well as autofocus lenses that cover only the APS-C image circle (equivalent to Canon RF-S lenses). For example, all Sigma lenses in this list are "DC" lenses, the company's designation for lenses made for APS-C cameras.
