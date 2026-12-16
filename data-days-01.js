@@ -1,0 +1,26 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 01: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["01"] = {
+"0101": [["maker",2291204,2009,"died"]],
+"0102": [["maker",144624,1931,"born"]],
+"0103": [["maker",65917,1876,"born"]],
+"0104": [["maker",77269,1903,"born"],["maker",216636,2016,"died"],["maker",2649575,1899,"born"]],
+"0105": [["maker",679654,1960,"died"],["maker",1378254,1950,"born"]],
+"0106": [["maker",69566,1806,"died"],["maker",449885,1770,"born"]],
+"0107": [["maker",9036,1943,"died"],["maker",559142,1978,"born"]],
+"0110": [["electrical",1329193,2006,"founded"],["maker",1064974,1836,"born"],["maker",2958822,1768,"died"]],
+"0114": [["maker",76741,1944,"born"],["maker",364568,1870,"born"]],
+"0115": [["maker",60992,1803,"born"],["maker",2537308,1926,"died"]],
+"0116": [["maker",4121282,2013,"died"],["maker",250551,1957,"died"]],
+"0117": [["maker",52580,1947,"died"],["maker",68243,1318,"died"]],
+"0118": [["maker",924819,1985,"born"],["maker",205825,1932,"born"]],
+"0120": [["maker",116830,1803,"born"]],
+"0121": [["maker",318449,1901,"died"],["maker",70441,1763,"died"]],
+"0122": [["maker",97092,1878,"died"]],
+"0123": [["maker",522207,1920,"born"]],
+"0124": [["maker",3190360,2017,"died"]],
+"0125": [["maker",472510,1878,"born"],["maker",506320,1870,"born"]],
+"0126": [["maker",1515344,1878,"died"],["maker",1797883,2008,"died"],["maker",76426,1908,"born"]],
+"0127": [["maker",2987116,1910,"died"],["maker",1754450,1944,"born"]],
+"0128": [["maker",128708,1822,"born"],["maker",325118,1967,"died"],["maker",73109,1969,"died"],["maker",4934739,1944,"born"],["maker",2427736,1829,"died"]],
+"0130": [["maker",86524,1711,"born"]]
+};
